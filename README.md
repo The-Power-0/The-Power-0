@@ -66,9 +66,15 @@ The best technology gets out of the way. A TV should be more than a collection o
 </tr>
 </table>
 
-### Performance
+### Gaming & performance
 
 <table>
+<tr>
+<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerMix"><img src="https://raw.githubusercontent.com/The-Power-0/PowerMix/main/assets/PowerMix-logo.svg" width="240" alt="PowerMix artwork"></a></td>
+<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerMix">PowerMix</a></h3>
+<strong>Hear the game. Hear your team. Stay in the moment.</strong><p>A native Windows game-and-voice mixer with independent audio controls, managed virtual audio devices and direct two-PC LAN voice. Designed for playing together on a trusted home network, without an external mixamp or separate voice server.</p>
+<p><sub>Windows x64 · Alpha · Private-signed test release</sub></p><p><a href="https://github.com/The-Power-0/PowerMix">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerMix/releases">Releases</a></p></td>
+</tr>
 <tr>
 <td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerForge"><img src="https://raw.githubusercontent.com/The-Power-0/PowerForge/main/assets/brand/powerforge-banner.svg" width="240" alt="PowerForge artwork"></a></td>
 <td width="69%"><h3><a href="https://github.com/The-Power-0/PowerForge">PowerForge</a></h3>
@@ -79,7 +85,7 @@ The best technology gets out of the way. A TV should be more than a collection o
 
 ## How it fits together
 
-The products are designed around two connected workflows, with Home Assistant serving as the optional coordination layer—not a requirement for every app.
+The products cover coordinated media and smart-home workflows as well as standalone gaming tools. Home Assistant is an optional coordination layer—not a requirement for every app.
 
 ```mermaid
 flowchart TD
@@ -96,12 +102,21 @@ flowchart TD
     HA -->|"Web dashboard"| HV["HomeVision"]
   end
   Phone["iPhone / compatible sender"] -->|"AirPlay audio"| PC["PowerCast"]
+  subgraph Gaming["Play together on your LAN"]
+    PC1["Gaming PC"] --> PM1["PowerMix"]
+    PC2["Second gaming PC"] --> PM2["PowerMix"]
+    PM1 <-->|"Direct LAN voice"| PM2
+    PM1 --> HS1["Headset"]
+    PM2 --> HS2["Headset"]
+  end
   classDef media fill:#172b56,stroke:#718dff,color:#fff
   classDef home fill:#382039,stroke:#e65c82,color:#fff
   classDef hub fill:#184e64,stroke:#5fc6e8,color:#fff
   class PP,PL,PP2 media
   class PB,Plugin,Launcher,HV,PC home
   class HA hub
+  classDef gaming fill:#481724,stroke:#e51d3d,color:#fff
+  class PM1,PM2 gaming
 ```
 
 ### A home that works together
@@ -113,15 +128,16 @@ flowchart TD
 | Cast music from your phone and enjoy the artwork on TV | [PowerCast](https://github.com/The-Power-0/PowerCast) |
 | Give every TV its own home screen and seasonal wallpaper | [PowerLauncher](https://github.com/The-Power-0/PowerLauncher) + both [PowerBackdrop components](https://github.com/The-Power-0/PowerBackdrop) |
 | Put a smart home dashboard or other web display on TV | [HomeVision](https://github.com/The-Power-0/HomeVision) |
+| Mix game audio and talk directly to another player on the same LAN | [PowerMix](https://github.com/The-Power-0/PowerMix) (two-PC alpha; trusted private LAN) |
 | Explore alternative cooling controls for a supported gaming laptop | [PowerForge](https://github.com/The-Power-0/PowerForge) (experimental, hardware-specific) |
 
-No single subscription or installation is required for the family. Install only what you need. PowerCast and PowerForge are independent of the two paired TV workflows; HomeVision needs only a suitable web dashboard to display.
+No single subscription or installation is required for the family. Install only what you need. PowerCast, PowerMix and PowerForge are independent of the paired TV workflows; HomeVision needs only a suitable web dashboard to display.
 
 ## Our story
 
 The Power grew from a practical question: **what if the software in a real home were built around the way people actually use it?**
 
-Entertainment is a natural starting point. PowerPlay makes the television remote the center of the experience; PowerLink extends that experience across rooms through Home Assistant. HomeVision brings dashboards onto televisions, while PowerLauncher gives the TV a more personal starting point. PowerBackdrop follows naturally: instead of managing wallpaper files on every device, maintain one library and deliver media suited to each TV. PowerCast rounds out the entertainment experience by giving music its own place on the screen. PowerForge applies the same thinking to a different setting: responsive control with less unnecessary work in the background.
+Entertainment is a natural starting point. PowerPlay makes the television remote the center of the experience; PowerLink extends that experience across rooms through Home Assistant. HomeVision brings dashboards onto televisions, while PowerLauncher gives the TV a more personal starting point. PowerBackdrop follows naturally: instead of managing wallpaper files on every device, maintain one library and deliver media suited to each TV. PowerCast rounds out the entertainment experience by giving music its own place on the screen. PowerForge applies the same thinking to a different setting: responsive control with less unnecessary work in the background. PowerMix grew from gaming together at home—bringing game audio and direct LAN voice into one local mixer so that talking to the person on the next PC can feel more natural.
 
 The aim is not to make everything one giant app. It is to make each tool do its job well, while letting the pieces connect where those connections make life easier.
 
@@ -145,7 +161,7 @@ Each project has its own setup guide, compatibility requirements, licensing info
 <details>
 <summary>Project foundations and acknowledgements</summary>
 
-The family includes independently maintained derivative projects as well as companion integrations. Thanks to the upstream developers and communities behind [Plezy](https://github.com/edde746/plezy), [FirePlay](https://github.com/jimnoneill/FirePlay), [Arc Launcher](https://github.com/meddouribadis/arclauncher), [DataVision](https://github.com/ayumilove/DataVision), [TV Bro](https://github.com/truefedex/tv-bro) and AeroForge, along with the technologies and contributors that make these projects possible. See the individual repositories for current notices, license terms, and release-specific limitations.
+The family includes independently maintained derivative projects as well as companion integrations. Thanks to the upstream developers and communities behind [Plezy](https://github.com/edde746/plezy), [FirePlay](https://github.com/jimnoneill/FirePlay), [Arc Launcher](https://github.com/meddouribadis/arclauncher), [DataVision](https://github.com/ayumilove/DataVision), [TV Bro](https://github.com/truefedex/tv-bro), AeroForge, [Virtual Cables](https://github.com/tarekwasfy01/Virtual-Cables) and [USB/IP-Win2](https://github.com/vadimgrn/usbip-win2), along with the technologies and contributors that make these projects possible. See the individual repositories for current notices, license terms, and release-specific limitations.
 
 The Power projects are independent and are not endorsed by the upstream projects, platform vendors, or services they support.
 
