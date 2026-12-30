@@ -6,7 +6,7 @@
 
 A family of independently maintained software for entertainment, smart homes, and performance-conscious computing.
 
-[Explore the software](#explore-the-software) · [How it fits together](#how-it-fits-together) · [Our story](#our-story) · [Get involved](#get-involved)
+[Explore the software](#explore-the-software) · [How it fits together](#how-it-fits-together) · [Our story](#our-story) · [Get involved](#get-involved) · [Licensing](LICENSING.md)
 
 </div>
 
@@ -148,6 +148,10 @@ The aim is not to make everything one giant app. It is to make each tool do its 
 - **Performance first:** favor responsive controls, appropriate media quality, native implementations where beneficial, and low background overhead.
 - **Honest development:** distinguish released features, beta experiments and verification still in progress.
 - **Respect for the foundations:** recognize upstream projects and contributors, and follow the applicable licenses and notices.
+
+## Licensing and project identity
+
+Our projects follow their individual upstream and component licenses. New original applications and 8PM mods default to GPL-3.0-only, while reusable interoperability components may use Apache-2.0. See the [software family licensing policy](LICENSING.md) and [project identity policy](TRADEMARKS.md), including the current redistribution holds and release checklist.
 
 ## Get involved
 
