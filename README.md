@@ -4,134 +4,66 @@
 
 ### Make technology feel like home.
 
-A family of independently maintained software for entertainment, smart homes, and performance-conscious computing.
+A family of independently maintained software for entertainment, smart homes, gaming, and local multiplayer.
 
-[Explore the software](#explore-the-software) · [How it fits together](#how-it-fits-together) · [Our story](#our-story) · [Get involved](#get-involved) · [Licensing](LICENSING.md)
+[![Documentation](https://img.shields.io/badge/Explore-Documentation-7C3AED?style=for-the-badge)](https://the-power-0.github.io/)
+[![Integrations](https://img.shields.io/badge/Guides-Integrations-506B84?style=for-the-badge)](https://the-power-0.github.io/integrations/)
+[![Projects](https://img.shields.io/badge/GitHub-Projects-30303B?style=for-the-badge&logo=github)](https://github.com/The-Power-0?tab=repositories)
+
+[Entertainment](#entertainment) · [Connected home](#connected-home) · [Gaming & performance](#gaming--performance) · [8PM](#8pm-local-multiplayer) · [Licensing](LICENSING.md)
 
 </div>
 
 ---
 
-## Welcome home
-
-The best technology gets out of the way. A TV should be more than a collection of apps. Your media should follow you from room to room. Your smart home should be easy to see and control. And a gaming utility should leave your computer's resources for the game itself.
-
-**The Power** brings these ideas together through purpose-built tools that work independently, integrate where useful, and give you more control over the devices you already own.
-
 ## Explore the software
+
+The full technical reference, compatibility notes, instructions and integrations now live in the **[The Power documentation hub](https://the-power-0.github.io/)**. Each project can work independently; interoperable tools are linked in the [integration guides](https://the-power-0.github.io/integrations/).
 
 ### Entertainment
 
 <table>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerPlay"><img src="https://raw.githubusercontent.com/The-Power-0/PowerPlay/main/docs/artwork/powerplay-banner.svg" width="240" alt="PowerPlay artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerPlay">PowerPlay</a></h3>
-<strong>Your Plex library, made for the TV.</strong><p>A remote-first Plex player for Fire TV with smarter episode rotation, audio controls and A/V synchronization. Pair with PowerLink to carry the same queue and playback position between rooms.</p>
-<p><sub>Fire TV · Stable release channel</sub></p><p><a href="https://github.com/The-Power-0/PowerPlay">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerPlay/releases/latest">Latest stable release</a></p></td>
-</tr>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerLink"><img src="https://raw.githubusercontent.com/The-Power-0/PowerLink/main/assets/brand/powerlink-banner.svg" width="240" alt="PowerLink artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerLink">PowerLink</a></h3>
-<strong>The connection between your rooms.</strong><p>A Home Assistant integration for shared PowerShuffle history, device pairing, wake routines, verified playback handoffs and recording-based automatic A/V calibration.</p>
-<p><sub>Home Assistant · Stable release channel</sub></p><p><a href="https://github.com/The-Power-0/PowerLink">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerLink/releases/latest">Latest stable release</a></p></td>
-</tr>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerCast"><img src="https://raw.githubusercontent.com/The-Power-0/PowerCast/main/docs/artwork/powercast-banner.svg" width="240" alt="PowerCast artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerCast">PowerCast</a></h3>
-<strong>Give your music a screen of its own.</strong><p>A native AirPlay receiver for Fire TV. Cast compatible audio from your phone and see album artwork, track information, adaptive colors and real-time visualizers. Choose a receiver by room.</p>
-<p><sub>Fire TV · Beta</sub></p><p><a href="https://github.com/The-Power-0/PowerCast">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerCast/releases">Releases</a></p></td>
-</tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerPlay"><img src="https://raw.githubusercontent.com/The-Power-0/PowerPlay/main/docs/artwork/powerplay-banner.svg" width="200" alt="PowerPlay"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerPlay">PowerPlay</a></h3><strong>Plex, built for the remote.</strong><p>Your Plex library, smart shuffle, room-to-room playback and calibrated audio.</p><p><sub>Fire TV · Stable</sub></p><p><a href="https://the-power-0.github.io/projects/powerplay/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerPlay/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerLink"><img src="https://raw.githubusercontent.com/The-Power-0/PowerLink/main/assets/brand/powerlink-banner.svg" width="200" alt="PowerLink"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerLink">PowerLink</a></h3><strong>The connection between your rooms.</strong><p>Companion integration for PowerPlay playback, PowerShuffle, device pairing and A/V calibration.</p><p><sub>Home Assistant · Stable</sub></p><p><a href="https://the-power-0.github.io/projects/powerlink/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerLink/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerCast"><img src="https://raw.githubusercontent.com/The-Power-0/PowerCast/main/docs/artwork/powercast-banner.svg" width="200" alt="PowerCast"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerCast">PowerCast</a></h3><strong>Give your music a screen of its own.</strong><p>Native AirPlay audio receiver with album artwork, real-time visualizers and responsive Party Engine lighting.</p><p><sub>Fire TV · Release</sub></p><p><a href="https://the-power-0.github.io/projects/powercast/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerCast/releases">Release information</a></p></td></tr>
 </table>
 
-### Your connected home
+### Connected home
 
 <table>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerLauncher"><img src="https://raw.githubusercontent.com/The-Power-0/PowerLauncher/main/assets/PowerLauncher_Master.svg" width="155" alt="PowerLauncher artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerLauncher">PowerLauncher</a></h3>
-<strong>Make the TV feel like yours.</strong><p>A native, customizable TV home screen with remote-friendly app navigation, dynamic app artwork, Watch Next and a wallpaper-only mode. Supports locally played video wallpapers through PowerBackdrop.</p>
-<p><sub>Fire TV / Android TV · Beta</sub></p><p><a href="https://github.com/The-Power-0/PowerLauncher">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerLauncher/releases">Releases</a></p></td>
-</tr>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerBackdrop"><img src="https://raw.githubusercontent.com/The-Power-0/PowerBackdrop/main/assets/PowerBackdrop_Master.svg" width="145" alt="PowerBackdrop artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerBackdrop">PowerBackdrop</a></h3>
-<strong>One wallpaper library. Every TV.</strong><p>Manage images, videos, seasonal schedules and per-device quality from Home Assistant. The native TV plugin securely retrieves and caches the selected media; PowerLauncher renders it locally. Includes library usage and device cache management.</p>
-<p><sub>Home Assistant + Android TV plugin · Beta</sub></p><p><a href="https://github.com/The-Power-0/PowerBackdrop">Home Assistant integration</a> · <a href="https://github.com/The-Power-0/PowerBackdrop-Plugin">TV plugin</a><br><a href="https://github.com/The-Power-0/PowerBackdrop/releases">Integration releases</a> · <a href="https://github.com/The-Power-0/PowerBackdrop-Plugin/releases">Plugin releases</a></p></td>
-</tr>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/HomeVision"><img src="https://raw.githubusercontent.com/The-Power-0/HomeVision/main/app/src/main/res/drawable-nodpi/homevision_banner.png" width="240" alt="HomeVision artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/HomeVision">HomeVision</a></h3>
-<strong>Your dashboard, on the big screen.</strong><p>A lightweight TV browser for displaying a web dashboard in fullscreen kiosk mode. Remote-friendly navigation and network recovery make it a natural choice for Home Assistant dashboards and other local web displays.</p>
-<p><sub>Fire TV / Android TV · See release and compatibility notes</sub></p><p><a href="https://github.com/The-Power-0/HomeVision">Project & setup</a> · <a href="https://github.com/The-Power-0/HomeVision/releases">Releases</a></p></td>
-</tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerLauncher"><img src="https://raw.githubusercontent.com/The-Power-0/PowerLauncher/main/assets/PowerLauncher_Master.svg" width="200" alt="PowerLauncher"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerLauncher">PowerLauncher</a></h3><strong>Your TV, your home screen.</strong><p>Customizable native TV launcher with dynamic app artwork and local video wallpapers.</p><p><sub>Android TV / Fire TV · Beta</sub></p><p><a href="https://the-power-0.github.io/projects/powerlauncher/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerLauncher/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerBackdrop"><img src="https://raw.githubusercontent.com/The-Power-0/PowerBackdrop/main/assets/PowerBackdrop_Master.svg" width="200" alt="PowerBackdrop"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerBackdrop">PowerBackdrop</a></h3><strong>One wallpaper library. Every TV.</strong><p>Centralized image and video wallpaper management with per-device scheduling and optimized media.</p><p><sub>Home Assistant · Beta</sub></p><p><a href="https://the-power-0.github.io/projects/powerbackdrop/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerBackdrop/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerBackdrop-Plugin"><img src="https://raw.githubusercontent.com/The-Power-0/PowerBackdrop-Plugin/main/assets/PowerBackdrop_Master.svg" width="200" alt="PowerBackdrop Plugin"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerBackdrop-Plugin">PowerBackdrop Plugin</a></h3><strong>Your wallpaper, delivered locally.</strong><p>Native wallpaper provider for PowerLauncher and compatible Arc Launcher devices.</p><p><sub>Android TV / Fire TV · Beta</sub></p><p><a href="https://the-power-0.github.io/projects/powerbackdrop-plugin/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerBackdrop-Plugin/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/HomeVision"><img src="https://raw.githubusercontent.com/The-Power-0/HomeVision/main/app/src/main/res/drawable-nodpi/homevision_banner.png" width="200" alt="HomeVision"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/HomeVision">HomeVision</a></h3><strong>Your dashboard, on the big screen.</strong><p>Fullscreen kiosk browser for your own dashboards, with remote-friendly navigation.</p><p><sub>Android TV / Fire TV · Release</sub></p><p><a href="https://the-power-0.github.io/projects/homevision/">Documentation</a> · <a href="https://github.com/The-Power-0/HomeVision/releases">Release information</a></p></td></tr>
 </table>
 
 ### Gaming & performance
 
 <table>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerMix"><img src="https://raw.githubusercontent.com/The-Power-0/PowerMix/main/assets/PowerMix-logo.svg" width="240" alt="PowerMix artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerMix">PowerMix</a></h3>
-<strong>Hear the game. Hear your team. Stay in the moment.</strong><p>A native Windows game-and-voice mixer with independent audio controls, managed virtual audio devices and direct two-PC LAN voice. Designed for playing together on a trusted home network, without an external mixamp or separate voice server.</p>
-<p><sub>Windows x64 · Alpha · Private-signed test release</sub></p><p><a href="https://github.com/The-Power-0/PowerMix">Project & setup</a> · <a href="https://github.com/The-Power-0/PowerMix/releases">Releases</a></p></td>
-</tr>
-<tr>
-<td width="31%" align="center"><a href="https://github.com/The-Power-0/PowerForge"><img src="https://raw.githubusercontent.com/The-Power-0/PowerForge/main/assets/brand/powerforge-banner.svg" width="240" alt="PowerForge artwork"></a></td>
-<td width="69%"><h3><a href="https://github.com/The-Power-0/PowerForge">PowerForge</a></h3>
-<strong>Cooling control that stays out of the way.</strong><p>An experimental Windows utility for supported Acer Nitro gaming laptops, focused on responsive fan profiles, lightweight telemetry and reduced background activity. Hardware validation and upstream redistribution permission remain unresolved; no measured FPS gains are claimed.</p>
-<p><sub>Windows x64 · Experimental alpha</sub></p><p><a href="https://github.com/The-Power-0/PowerForge">Project, development & compatibility</a></p></td>
-</tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerMix"><img src="https://raw.githubusercontent.com/The-Power-0/PowerMix/main/assets/PowerMix-logo.svg" width="200" alt="PowerMix"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerMix">PowerMix</a></h3><strong>Hear the game. Hear your team. Stay in the moment.</strong><p>Native game-audio mixer and low-latency peer-to-peer LAN voice.</p><p><sub>Windows x64 · Alpha</sub></p><p><a href="https://the-power-0.github.io/projects/powermix/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerMix/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerForge"><img src="https://raw.githubusercontent.com/The-Power-0/PowerForge/main/assets/brand/powerforge-banner.svg" width="200" alt="PowerForge"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerForge">PowerForge</a></h3><strong>Cooling control that stays out of the way.</strong><p>Experimental fan and hardware control with a native thermal engine and demand-based monitoring.</p><p><sub>Windows x64 / Acer Nitro · Alpha</sub></p><p><a href="https://the-power-0.github.io/projects/powerforge/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerForge/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerArena"><img src="https://raw.githubusercontent.com/The-Power-0/PowerArena/main/assets/branding/PowerArena-Wordmark.svg" width="200" alt="PowerArena"></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerArena">PowerArena</a></h3><strong>Make your game room feel like an esports arena.</strong><p>LAN-first cinematic Counter-Strike 2 match atmosphere, scoreboard and completed-round production cues.</p><p><sub>Fire TV + CS2 · Preview</sub></p><p><a href="https://the-power-0.github.io/projects/powerarena/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerArena/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/PowerPad"><strong>PowerPad</strong></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/PowerPad">PowerPad</a></h3><strong>One party. One controller session.</strong><p>Session-wide QR Controller integration and linked game profiles for Playnite.</p><p><sub>Windows / Playnite 10 · Preview</sub></p><p><a href="https://the-power-0.github.io/projects/powerpad/">Documentation</a> · <a href="https://github.com/The-Power-0/PowerPad/releases">Release information</a></p></td></tr>
+<tr><td width="28%" align="center"><a href="https://github.com/The-Power-0/OdysseyLocalCoop"><strong>OdysseyTogether</strong></a></td><td width="72%"><h3><a href="https://github.com/The-Power-0/OdysseyLocalCoop">OdysseyTogether</a></h3><strong>Two full players. One shared adventure.</strong><p>Experimental shared-screen local co-op with independently controlled player characters.</p><p><sub>Ryujinx / Odyssey 1.4.1 · Alpha</sub></p><p><a href="https://the-power-0.github.io/projects/odysseylocalcoop/">Documentation</a> · <a href="https://github.com/The-Power-0/OdysseyLocalCoop/releases">Release information</a></p></td></tr>
 </table>
+
+### 8PM Local Multiplayer
+
+<div align="center"><img src="https://raw.githubusercontent.com/The-Power-0/The-Power-0.github.io/main/assets/8pm.svg" width="300" alt="8PM local multiplayer" /></div>
+
+Local multiplayer projects for larger groups, portable setup and convenient controller workflows. These are unofficial fan projects and do not distribute original game data. Use your own compatible copies and review the release-specific limitations.
+
+| Project | Focus | Documentation & releases |
+| --- | --- | --- |
+| [8PM Mario Party 7](https://github.com/The-Power-0/8PM-Mario-Party-7) | Portable Windows launcher and eight-controller bridge for the game's native eight-player modes. | [Guide](https://the-power-0.github.io/projects/8pm-mario-party-7/) · [Releases](https://github.com/The-Power-0/8PM-Mario-Party-7/releases) |
+| [8PM Mario Kart Wii](https://github.com/The-Power-0/8PM-Mario-Kart-Wii) | Portable WiiCompiled setup for the upstream eight-player splitscreen mod. | [Guide](https://the-power-0.github.io/projects/8pm-mario-kart-wii/) · [Releases](https://github.com/The-Power-0/8PM-Mario-Kart-Wii/releases) |
+| [8PM Mario Strikers](https://github.com/The-Power-0/8PM-Mario-Strikers) | Windows portability-focused fork of strikers-recomp with a full game-free installer beta. | [Guide](https://the-power-0.github.io/projects/8pm-mario-strikers/) · [Releases](https://github.com/The-Power-0/8PM-Mario-Strikers/releases) |
+| [8PM SMBR2](https://github.com/The-Power-0/8PM-SMBR2) | Offline multiplayer mod for Super Bomberman R 2 with a shared Joy-Con Left controller profile. | [Guide](https://the-power-0.github.io/projects/8pm-smbr2/) · [Releases](https://github.com/The-Power-0/8PM-SMBR2/releases) |
+| [8PM Party Golf](https://github.com/The-Power-0/8PM-Party-Golf) | Local eight-controller mod with automatic 8P selection and shared menu control. | [Guide](https://the-power-0.github.io/projects/8pm-party-golf/) · [Releases](https://github.com/The-Power-0/8PM-Party-Golf/releases) |
 
 ## How it fits together
 
-The products cover coordinated media and smart-home workflows as well as standalone gaming tools. Home Assistant is an optional coordination layer—not a requirement for every app.
-
-```mermaid
-flowchart TD
-  subgraph Media["Watch across rooms"]
-    Plex["Your Plex library"] --> PP["PowerPlay"]
-    PP <-->|"Queue · position · PowerShuffle"| PL["PowerLink"]
-    PL --- HA["Home Assistant"]
-    PL -->|"Verified handoff"| PP2["PowerPlay on another TV"]
-  end
-  subgraph Home["Make the TV yours"]
-    HA --> PB["PowerBackdrop"]
-    PB -->|"Optimized media · per-TV settings"| Plugin["PowerBackdrop Plugin"]
-    Plugin -->|"Cached local wallpaper"| Launcher["PowerLauncher"]
-    HA -->|"Web dashboard"| HV["HomeVision"]
-  end
-  Phone["iPhone / compatible sender"] -->|"AirPlay audio"| PC["PowerCast"]
-  subgraph Gaming["Play together on your LAN"]
-    PC1["Gaming PC"] --> PM1["PowerMix"]
-    PC2["Second gaming PC"] --> PM2["PowerMix"]
-    PM1 <-->|"Direct LAN voice"| PM2
-    PM1 --> HS1["Headset"]
-    PM2 --> HS2["Headset"]
-  end
-  classDef media fill:#172b56,stroke:#718dff,color:#fff
-  classDef home fill:#382039,stroke:#e65c82,color:#fff
-  classDef hub fill:#184e64,stroke:#5fc6e8,color:#fff
-  class PP,PL,PP2 media
-  class PB,Plugin,Launcher,HV,PC home
-  class HA hub
-  classDef gaming fill:#481724,stroke:#e51d3d,color:#fff
-  class PM1,PM2 gaming
-```
-
-### A home that works together
-
-| When you want to… | Start with… |
-| --- | --- |
-| Keep watching a show in another room, with the queue intact | [PowerPlay](https://github.com/The-Power-0/PowerPlay) + [PowerLink](https://github.com/The-Power-0/PowerLink) |
-| Tune lip-sync using a recording from your usual viewing position | [PowerPlay](https://github.com/The-Power-0/PowerPlay) + [PowerLink](https://github.com/The-Power-0/PowerLink) (Auto Sync 2; verify the preview before saving) |
-| Cast music from your phone and enjoy the artwork on TV | [PowerCast](https://github.com/The-Power-0/PowerCast) |
-| Give every TV its own home screen and seasonal wallpaper | [PowerLauncher](https://github.com/The-Power-0/PowerLauncher) + both [PowerBackdrop components](https://github.com/The-Power-0/PowerBackdrop) |
-| Put a smart home dashboard or other web display on TV | [HomeVision](https://github.com/The-Power-0/HomeVision) |
-| Mix game audio and talk directly to another player on the same LAN | [PowerMix](https://github.com/The-Power-0/PowerMix) (two-PC alpha; trusted private LAN) |
-| Explore alternative cooling controls for a supported gaming laptop | [PowerForge](https://github.com/The-Power-0/PowerForge) (experimental, hardware-specific) |
-
-No single subscription or installation is required for the family. Install only what you need. PowerCast, PowerMix and PowerForge are independent of the paired TV workflows; HomeVision needs only a suitable web dashboard to display.
+[Explore the integration and setup guides](https://the-power-0.github.io/integrations/): room-to-room Plex playback, centralized TV wallpapers, dashboard kiosk setup, AirPlay, LAN voice, match atmosphere and local multiplayer sessions.
 
 ## Our story
 
@@ -177,6 +109,6 @@ The Power projects are independent and are not endorsed by the upstream projects
 
 **THE POWER** · Better experiences, built around your home.
 
-[Back to top](#the-power) · [GitHub profile](https://github.com/The-Power-0)
+[Documentation](https://the-power-0.github.io/) · [GitHub profile](https://github.com/The-Power-0)
 
 </div>
